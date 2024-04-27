@@ -1,1 +1,2 @@
-Welcome to the LinguaPlayHub wiki!
+# 开发记录
+本文档只是作为开发记录，问题备忘和想法记录。
